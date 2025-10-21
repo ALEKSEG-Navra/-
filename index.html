@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <title>Car Rental — макет</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="car(3) 1.png" alt="logo" class="logo-img" />
+      </div>
+
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">Транспорт</a>
+        <a href="#">Подробности</a>
+        <a href="#">О нас</a>
+        <a href="#">Контакты</a>
+      </nav>
+
+      <div class="header-contacts">
+        <div class="phone">Нужна помощь?<br><strong>+7 788 768 29 19</strong></div>
+      </div>
+    </div>
+  </header>
+
+
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+      <img src="cosySec.png" alt="" class="hero-car">
+       
+
+        <div class="hero-text">
+          <h1>Испытай дорогу, как никогда раньше</h1>
+          <p class="lead">Движение — наша природа. Растём, совершенствуемся, ускоряемся.</p>
+          <a class="btn primary" href="#">Посмотреть все автомобили</a>
+        </div>
+      </div>
+
+      <aside class="booking-card" aria-labelledby="booking-title">
+        <h3 id="booking-title">Книга о машинах</h3>
+
+        <label>Тип автомобиля
+          <select name="type" id="type">
+            <option>Седан</option>
+            <option>Спорт</option>
+            <option>Кабриолет</option>
+            <option>Пикап</option>
+            <option>Минивэн</option>
+          </select>
+        </label>
+
+        <label>Место получения
+          <input type="text" name="place" placeholder="Город или адрес" />
+        </label>
+
+        <label>Сервис-центр
+          <select name="service" id="service">
+            <option>Центральный</option>
+            <option>Северный</option>
+            <option>Южный</option>
+          </select>
+        </label>
+
+        <div class="date-row">
+          <label>Дата получения
+            <input type="date" name="date_from" />
+          </label>
+          <label>Дата выдачи
+            <input type="date" name="date_to" />
+          </label>
+        </div>
+
+        <button class="btn book" id="bookBtn" type="button">Book now</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container features-inner">
+      <div class="feature">
+        <img src="g3457.png" alt="Доступность" />
+        <h4>Доступность</h4>
+        <p>Совершенство рождается из постоянства. Движение делает нас сильнее.</p>
+      </div>
+
+      <div class="feature">
+        <img src="g590.png" alt="Комфорт" />
+        <h4>Комфорт</h4>
+        <p>Рост и уверенность рождаются через движение и стремление вперёд.</p>
+      </div>
+
+      <div class="feature">
+        <img src="wallet(1) 1.png" alt="Экономия" />
+        <h4>Экономия</h4>
+        <p>Ценят удобство — и рациональность в управлении движением.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cars">
+    <div class="container">
+      <div class="cars-head">
+        <h2>Выберите автомобиль, который вам подходит</h2>
+        <a href="#" class="see-all">Посмотреть все →</a>
+      </div>
+
+      <div class="car-grid">
+        <article class="car">
+          <div class="car-image">
+            <img src="Img.png" alt="Mercedes" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Mercedes <span class="car-type">Sedan</span></h3>
+            <div class="price">$25 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+
+        <article class="car">
+          <div class="car-image">
+            <img src="Img (1).png" alt="Mercedes Sport" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Mercedes <span class="car-type">Sport</span></h3>
+            <div class="price">$50 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+
+        <article class="car">
+          <div class="car-image">
+            <img src="Img (2).png" alt="Mercedes" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Mercedes <span class="car-type">Sedan</span></h3>
+            <div class="price">$45 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+
+        <article class="car">
+          <div class="car-image">
+            <img src="Img (3).png" alt="Porsche" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Porsche <span class="car-type">SUV</span></h3>
+            <div class="price">$40 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+
+        <article class="car">
+          <div class="car-image">
+            <img src="Img (4).png" alt="Toyota" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Toyota <span class="car-type">Sedan</span></h3>
+            <div class="price">$35 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+
+        <article class="car">
+          <div class="car-image">
+            <img src="Img (5).png" alt="Porsche" class="car-img" />
+          </div>
+          <div class="car-body">
+            <h3>Porsche <span class="car-type">SUV</span></h3>
+            <div class="price">$50 000</div>
+            <div class="car-meta">
+              <span>Автомат</span>
+              <span>PB 95</span>
+              <span>Кондиционер</span>
+            </div>
+            <button class="btn small">View Details</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="facts">
+    <div class="container facts-inner">
+      <h2>Факты о цифрах</h2>
+      <p class="facts-sub">Развитие начинается с уверенности. Каждый шаг делает нас сильнее.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">540+</div>
+          <div class="stat-label">Машин</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">20k+</div>
+          <div class="stat-label">Пользователей</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">25+</div>
+          <div class="stat-label">Лет</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">20M+</div>
+          <div class="stat-label">Миль</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="download-app">
+    <div class="container download-inner">
+      <div class="download-left">
+        <h2>Скачать на смартфон</h2>
+        <p>Движение рождает уверенность. Каждый путь — шаг к совершенству.</p>
+        <div class="store-links">
+
+          <img src="App Store.png" alt="App Store" />
+          <img src="Google Play.png" alt="Google Play" />
+
+        </div>
+      </div>
+      <div class="download-right">
+
+        <img src="Group 12.png" alt="phone mockup" class="phone-mock" />
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Наслаждайтесь каждой милей в компании очаровательных друзей.</h2>
+        <p>Совершенство рождается здесь. Каждый момент — точка и направление.</p>
+      </div>
+      <div class="cta-form">
+        <input type="text" placeholder="Город" />
+        <button class="btn">Поиск</button>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <img src="car(3) 1.png" alt="logo" class="logo-img footer-logo" />
+        <p>Движение управляется точностью и равновесием. Сила рождается из уверенного направления.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Полезные ссылки</h4>
+        <ul>
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Контакты</a></li>
+          <li><a href="#">Блог</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p>email: tachca@mail.com</p>
+        <p>Телефон: +7 700 770 70 11</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Скачать приложение</h4>
+        <img src="App Store.png" alt="App Store" />
+        <img src="Google Play.png" alt="Google Play" />
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
